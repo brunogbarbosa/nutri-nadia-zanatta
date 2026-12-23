@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One photograph across every viewport.
 const heroPortrait = {
   src: "/images/nadia-hero.jpg",
-  alt: "Retrato de Nádia Zanatta de blazer preto e blusa branca, sentada e sorrindo em ensaio fotográfico",
+  alt: "Retrato de Nádia Zanatta de blazer preto e blusa branca, sorrindo em ensaio fotográfico",
 };
 
 export function Hero() {
